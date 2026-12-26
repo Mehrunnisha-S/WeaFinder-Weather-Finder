@@ -39,7 +39,7 @@ WeaFinder is a simple and user-friendly weather forecasting website that helps u
 
 #LIVE WEBSITE LINK
 
-
+https://weafinder.bolt.host
 
 #PROJECT WORKFLOW
 
@@ -47,7 +47,7 @@ Follow these steps to run the project locally.
 
 1. Clone the Repository
 
-git clone:
+git clone:https://github.com/Mehrunnisha-S/WeaFinder-Weather-Finder
 
 2. Open the Project
 
