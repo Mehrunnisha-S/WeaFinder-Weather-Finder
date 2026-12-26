@@ -39,7 +39,7 @@ WeaFinder is a simple and user-friendly weather forecasting website that helps u
 
 #LIVE WEBSITE LINK
 
-https://weafinder.bolt.host
+https://weafinder.bolt.host 
 
 #PROJECT WORKFLOW
 
